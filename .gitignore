@@ -1,0 +1,5 @@
+.env
+node_modules/
+wallet/wallet-bridge/node_modules/
+wallet/wallet-bridge/walletconnect-qr.png
+*.log

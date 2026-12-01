@@ -1,0 +1,21 @@
+{
+  "name": "bitget-grok-wallet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "node scripts/init-config.mjs",
+    "start": "node src/server.mjs",
+    "install:wallet-bridge": "npm --prefix wallet/wallet-bridge ci --ignore-scripts --no-audit --no-fund",
+    "tunnel": "cloudflared tunnel --url http://localhost:3001",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "dotenv": "18.0.10",
+    "express": "5.3.0"
+  }
+}
